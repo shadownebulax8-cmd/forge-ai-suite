@@ -1,5 +1,12 @@
 # 🚀 Forge — Production-Ready AI Content & Productivity SaaS Suite
 
+<p align="center">
+  <img src="https://shields.io" alt="React 18">
+  <img src="https://shields.io" alt="FastAPI">
+  <img src="https://shields.io" alt="Anthropic Claude">
+  <img src="https://shields.io" alt="Tailwind">
+</p>
+
 Forge is a multi-tool AI SaaS platform designed to offer high-utility productivity workflows out of the box. Engineered with a **FastAPI backend** and a modular **React + Vite frontend**, Forge acts as an automated workstation providing a general chat assistant alongside targeted content generators—all powered securely by the **Anthropic Claude API**. 
 
 Equipped with a built-in user authentication architecture, automated request monitoring, and an adjustable tier-limiting mechanism, Forge is structurally configured to be easily branded, integrated with payment gateways, and sold as a subscription software-as-a-service (SaaS) product.
