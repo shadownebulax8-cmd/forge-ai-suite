@@ -1,0 +1,14 @@
+# Backend sensitive files & environments
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/ai_suite.db
+
+# Frontend dependencies & builds
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Local OS files
+.DS_Store
+Thumbs.db
